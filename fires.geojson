@@ -1,0 +1,2085 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.57536,
+          12.29157
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 14:34",
+        "description": "Tarih (UTC): 07/04/2026 11:34<br>Tarih (TSİ): 07/04/2026 14:34<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 24.13 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.96823,
+          12.50111
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 14:34",
+        "description": "Tarih (UTC): 07/04/2026 11:34<br>Tarih (TSİ): 07/04/2026 14:34<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 13.92 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.96632,
+          12.69416
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 14:34",
+        "description": "Tarih (UTC): 07/04/2026 11:34<br>Tarih (TSİ): 07/04/2026 14:34<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 17.82 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.95428,
+          13.26045
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 14:34",
+        "description": "Tarih (UTC): 07/04/2026 11:34<br>Tarih (TSİ): 07/04/2026 14:34<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 10.53 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.38521,
+          13.5296
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 14:34",
+        "description": "Tarih (UTC): 07/04/2026 11:34<br>Tarih (TSİ): 07/04/2026 14:34<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 13.79 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.80873,
+          13.84093
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 14:34",
+        "description": "Tarih (UTC): 07/04/2026 11:34<br>Tarih (TSİ): 07/04/2026 14:34<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 11.84 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.05248,
+          14.41827
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 14:34",
+        "description": "Tarih (UTC): 07/04/2026 11:34<br>Tarih (TSİ): 07/04/2026 14:34<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 15.02 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.83446,
+          33.39114
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:20",
+        "description": "Tarih (UTC): 07/04/2026 22:20<br>Tarih (TSİ): 08/04/2026 01:20<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 13.34 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.8068,
+          34.89335
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:20",
+        "description": "Tarih (UTC): 07/04/2026 22:20<br>Tarih (TSİ): 08/04/2026 01:20<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 22.19 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.42968,
+          35.24612
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:20",
+        "description": "Tarih (UTC): 07/04/2026 22:20<br>Tarih (TSİ): 08/04/2026 01:20<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 14.68 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.00925,
+          35.6263
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:20",
+        "description": "Tarih (UTC): 07/04/2026 22:20<br>Tarih (TSİ): 08/04/2026 01:20<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 13.23 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.875,
+          35.68195
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:20",
+        "description": "Tarih (UTC): 07/04/2026 22:20<br>Tarih (TSİ): 08/04/2026 01:20<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 21.53 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.04315,
+          35.72225
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:20",
+        "description": "Tarih (UTC): 07/04/2026 22:20<br>Tarih (TSİ): 08/04/2026 01:20<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 13.25 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.6078,
+          24.50552
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 10.27 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.87866,
+          25.17565
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 13.38 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.38861,
+          25.64045
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 12.67 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.51203,
+          26.9896
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 14.66 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.31502,
+          29.21323
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 18.37 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.82231,
+          30.71809
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 18.74 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.27981,
+          30.75061
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 37.23 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.92203,
+          30.86225
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 13.79 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.14509,
+          30.99887
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 11.30 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.78793,
+          31.08844
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 12.38 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.95182,
+          31.2074
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 15.81 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.99293,
+          31.23369
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 15.85 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.1191,
+          31.26967
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 17.51 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.83852,
+          31.43242
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 10.21 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.09966,
+          32.06197
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 11.41 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.70699,
+          32.35038
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 10.85 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.21124,
+          32.49001
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 10.22 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.76704,
+          33.21978
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:22",
+        "description": "Tarih (UTC): 07/04/2026 22:22<br>Tarih (TSİ): 08/04/2026 01:22<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 16.58 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.91594,
+          22.53721
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:25",
+        "description": "Tarih (UTC): 07/04/2026 22:25<br>Tarih (TSİ): 08/04/2026 01:25<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 29.70 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.2658,
+          23.27018
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 01:25",
+        "description": "Tarih (UTC): 07/04/2026 22:25<br>Tarih (TSİ): 08/04/2026 01:25<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 67.13 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.28926,
+          23.52342
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:25",
+        "description": "Tarih (UTC): 07/04/2026 22:25<br>Tarih (TSİ): 08/04/2026 01:25<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 19.95 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.32315,
+          23.54731
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 01:25",
+        "description": "Tarih (UTC): 07/04/2026 22:25<br>Tarih (TSİ): 08/04/2026 01:25<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 74.73 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.61845,
+          23.82179
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:25",
+        "description": "Tarih (UTC): 07/04/2026 22:25<br>Tarih (TSİ): 08/04/2026 01:25<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 20.82 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.65818,
+          23.84497
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:25",
+        "description": "Tarih (UTC): 07/04/2026 22:25<br>Tarih (TSİ): 08/04/2026 01:25<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 21.65 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.15524,
+          35.48388
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 03:01",
+        "description": "Tarih (UTC): 08/04/2026 00:01<br>Tarih (TSİ): 08/04/2026 03:01<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 10.06 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.75185,
+          13.0203
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 03:07",
+        "description": "Tarih (UTC): 08/04/2026 00:07<br>Tarih (TSİ): 08/04/2026 03:07<br>Uydu: N21<br>Kaynak: VIIRS_NOAA21_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 12.31 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.29826,
+          12.56851
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:43",
+        "description": "Tarih (UTC): 07/04/2026 10:43<br>Tarih (TSİ): 07/04/2026 13:43<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 15.51 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.97805,
+          12.57048
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:43",
+        "description": "Tarih (UTC): 07/04/2026 10:43<br>Tarih (TSİ): 07/04/2026 13:43<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 12.06 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.78383,
+          12.57754
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:43",
+        "description": "Tarih (UTC): 07/04/2026 10:43<br>Tarih (TSİ): 07/04/2026 13:43<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 13.45 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.89919,
+          12.59324
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:43",
+        "description": "Tarih (UTC): 07/04/2026 10:43<br>Tarih (TSİ): 07/04/2026 13:43<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 11.26 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.67766,
+          12.5464
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:45",
+        "description": "Tarih (UTC): 07/04/2026 10:45<br>Tarih (TSİ): 07/04/2026 13:45<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 10.53 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.69263,
+          12.54934
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:45",
+        "description": "Tarih (UTC): 07/04/2026 10:45<br>Tarih (TSİ): 07/04/2026 13:45<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 11.48 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.67221,
+          14.12447
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:45",
+        "description": "Tarih (UTC): 07/04/2026 10:45<br>Tarih (TSİ): 07/04/2026 13:45<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 10.78 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.67964,
+          14.27971
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:45",
+        "description": "Tarih (UTC): 07/04/2026 10:45<br>Tarih (TSİ): 07/04/2026 13:45<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 10.86 - Olası yangın<br>Güven: Düşük",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.73809,
+          14.42854
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:45",
+        "description": "Tarih (UTC): 07/04/2026 10:45<br>Tarih (TSİ): 07/04/2026 13:45<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 10.70 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.01914,
+          15.43645
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:45",
+        "description": "Tarih (UTC): 07/04/2026 10:45<br>Tarih (TSİ): 07/04/2026 13:45<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 21.05 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.03089,
+          15.44711
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:45",
+        "description": "Tarih (UTC): 07/04/2026 10:45<br>Tarih (TSİ): 07/04/2026 13:45<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 14.22 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.90088,
+          18.51064
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:45",
+        "description": "Tarih (UTC): 07/04/2026 10:45<br>Tarih (TSİ): 07/04/2026 13:45<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 19.27 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.39541,
+          19.64843
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:45",
+        "description": "Tarih (UTC): 07/04/2026 10:45<br>Tarih (TSİ): 07/04/2026 13:45<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 19.40 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.316,
+          22.17511
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 11.73 - Olası yangın<br>Güven: Düşük",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.06359,
+          24.3095
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 31.36 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.0961,
+          24.50181
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 36.54 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.368,
+          25.43351
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 27.00 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.26519,
+          25.63595
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 20.58 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.69848,
+          25.92535
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 42.63 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.71213,
+          25.93307
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 36.59 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.22727,
+          25.96012
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 37.52 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.99847,
+          26.7803
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 34.39 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.02037,
+          26.78842
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 16.33 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.60532,
+          26.94765
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 13.54 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.61327,
+          27.0313
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 10.38 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.5567,
+          27.03514
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 14.63 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.71795,
+          28.49189
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 13:47",
+        "description": "Tarih (UTC): 07/04/2026 10:47<br>Tarih (TSİ): 07/04/2026 13:47<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 45.70 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.02122,
+          28.99761
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 19.68 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.86832,
+          30.38612
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 15.23 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.33121,
+          30.68385
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 12.10 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.98905,
+          30.76127
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 12.66 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.79174,
+          30.79034
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 13.15 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.67505,
+          30.89686
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 18.32 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.86264,
+          30.92011
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 22.45 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.87901,
+          30.94022
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 14.17 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.59541,
+          30.98763
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 11.34 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.32357,
+          31.12437
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 16.44 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.32453,
+          31.13982
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 14.29 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.21936,
+          31.21058
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 11.01 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.77553,
+          31.30502
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 15.85 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.28114,
+          31.31625
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 33.63 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.65819,
+          31.40215
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 12.32 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.13534,
+          31.41636
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 22.86 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.06892,
+          32.15946
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:49",
+        "description": "Tarih (UTC): 07/04/2026 10:49<br>Tarih (TSİ): 07/04/2026 13:49<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 12.15 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.68064,
+          40.32582
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:51",
+        "description": "Tarih (UTC): 07/04/2026 10:51<br>Tarih (TSİ): 07/04/2026 13:51<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 10.59 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60.85117,
+          36.46542
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 00:29",
+        "description": "Tarih (UTC): 07/04/2026 21:29<br>Tarih (TSİ): 08/04/2026 00:29<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 13.12 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.25805,
+          30.75581
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 00:31",
+        "description": "Tarih (UTC): 07/04/2026 21:31<br>Tarih (TSİ): 08/04/2026 00:31<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 38.76 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.1291,
+          31.00365
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 00:31",
+        "description": "Tarih (UTC): 07/04/2026 21:31<br>Tarih (TSİ): 08/04/2026 00:31<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 45.54 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Yüksek",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.97346,
+          31.23899
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 00:31",
+        "description": "Tarih (UTC): 07/04/2026 21:31<br>Tarih (TSİ): 08/04/2026 00:31<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 11.20 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.10278,
+          31.27156
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 00:31",
+        "description": "Tarih (UTC): 07/04/2026 21:31<br>Tarih (TSİ): 08/04/2026 00:31<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 29.77 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.25277,
+          23.27803
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 00:33",
+        "description": "Tarih (UTC): 07/04/2026 21:33<br>Tarih (TSİ): 08/04/2026 00:33<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 24.95 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.63172,
+          23.8314
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 00:33",
+        "description": "Tarih (UTC): 07/04/2026 21:33<br>Tarih (TSİ): 08/04/2026 00:33<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 21.74 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.1022,
+          25.24671
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 00:33",
+        "description": "Tarih (UTC): 07/04/2026 21:33<br>Tarih (TSİ): 08/04/2026 00:33<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 39.78 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.08697,
+          25.25377
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 00:33",
+        "description": "Tarih (UTC): 07/04/2026 21:33<br>Tarih (TSİ): 08/04/2026 00:33<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 28.12 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.10885,
+          25.25955
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 00:33",
+        "description": "Tarih (UTC): 07/04/2026 21:33<br>Tarih (TSİ): 08/04/2026 00:33<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 29.76 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.33979,
+          25.31007
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 00:33",
+        "description": "Tarih (UTC): 07/04/2026 21:33<br>Tarih (TSİ): 08/04/2026 00:33<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 10.11 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.24434,
+          25.87213
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 00:33",
+        "description": "Tarih (UTC): 07/04/2026 21:33<br>Tarih (TSİ): 08/04/2026 00:33<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 42.37 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.2261,
+          25.87329
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 00:33",
+        "description": "Tarih (UTC): 07/04/2026 21:33<br>Tarih (TSİ): 08/04/2026 00:33<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 25.63 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.17082,
+          27.72074
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 00:33",
+        "description": "Tarih (UTC): 07/04/2026 21:33<br>Tarih (TSİ): 08/04/2026 00:33<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 23.87 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.75006,
+          30.40917
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 02:12",
+        "description": "Tarih (UTC): 07/04/2026 23:12<br>Tarih (TSİ): 08/04/2026 02:12<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 10.37 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.2295,
+          33.69458
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 02:12",
+        "description": "Tarih (UTC): 07/04/2026 23:12<br>Tarih (TSİ): 08/04/2026 02:12<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 13.94 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.21801,
+          35.38725
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 02:12",
+        "description": "Tarih (UTC): 07/04/2026 23:12<br>Tarih (TSİ): 08/04/2026 02:12<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 13.50 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.64539,
+          27.50524
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 02:14",
+        "description": "Tarih (UTC): 07/04/2026 23:14<br>Tarih (TSİ): 08/04/2026 02:14<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 16.73 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.62822,
+          27.50988
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 02:14",
+        "description": "Tarih (UTC): 07/04/2026 23:14<br>Tarih (TSİ): 08/04/2026 02:14<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 11.01 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.56863,
+          27.5574
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 02:14",
+        "description": "Tarih (UTC): 07/04/2026 23:14<br>Tarih (TSİ): 08/04/2026 02:14<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 11.79 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.2575,
+          27.68268
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 02:14",
+        "description": "Tarih (UTC): 07/04/2026 23:14<br>Tarih (TSİ): 08/04/2026 02:14<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 15.32 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.2434,
+          27.68807
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 02:14",
+        "description": "Tarih (UTC): 07/04/2026 23:14<br>Tarih (TSİ): 08/04/2026 02:14<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 13.65 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.18684,
+          27.7161
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 02:14",
+        "description": "Tarih (UTC): 07/04/2026 23:14<br>Tarih (TSİ): 08/04/2026 02:14<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 15.15 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.66875,
+          29.013
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 02:14",
+        "description": "Tarih (UTC): 07/04/2026 23:14<br>Tarih (TSİ): 08/04/2026 02:14<br>Uydu: N20<br>Kaynak: VIIRS_NOAA20_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 10.41 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.2788,
+          16.23577
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:26",
+        "description": "Tarih (UTC): 07/04/2026 10:26<br>Tarih (TSİ): 07/04/2026 13:26<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 11.79 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.98027,
+          22.08016
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:26",
+        "description": "Tarih (UTC): 07/04/2026 10:26<br>Tarih (TSİ): 07/04/2026 13:26<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 12.60 - Olası yangın<br>Güven: Düşük",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.11806,
+          24.11577
+        ]
+      },
+      "properties": {
+        "name": "PATLAMA - 13:28",
+        "description": "Tarih (UTC): 07/04/2026 10:28<br>Tarih (TSİ): 07/04/2026 13:28<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 40.89 - Yüksek ısı (patlama/büyük yangın)<br>Güven: Orta",
+        "marker-color": "red",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.15079,
+          25.53521
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:28",
+        "description": "Tarih (UTC): 07/04/2026 10:28<br>Tarih (TSİ): 07/04/2026 13:28<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 11.31 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.24744,
+          25.7591
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:28",
+        "description": "Tarih (UTC): 07/04/2026 10:28<br>Tarih (TSİ): 07/04/2026 13:28<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 20.96 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.55502,
+          25.90386
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:28",
+        "description": "Tarih (UTC): 07/04/2026 10:28<br>Tarih (TSİ): 07/04/2026 13:28<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 18.25 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.5747,
+          27.05878
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:28",
+        "description": "Tarih (UTC): 07/04/2026 10:28<br>Tarih (TSİ): 07/04/2026 13:28<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 15.09 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.05949,
+          27.16756
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:28",
+        "description": "Tarih (UTC): 07/04/2026 10:28<br>Tarih (TSİ): 07/04/2026 13:28<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 14.65 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.9683,
+          28.94432
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:28",
+        "description": "Tarih (UTC): 07/04/2026 10:28<br>Tarih (TSİ): 07/04/2026 13:28<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 10.35 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          47.74495,
+          29.00506
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:28",
+        "description": "Tarih (UTC): 07/04/2026 10:28<br>Tarih (TSİ): 07/04/2026 13:28<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 21.44 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.17074,
+          31.25232
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:30",
+        "description": "Tarih (UTC): 07/04/2026 10:30<br>Tarih (TSİ): 07/04/2026 13:30<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 10.95 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.12165,
+          31.30196
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 13:30",
+        "description": "Tarih (UTC): 07/04/2026 10:30<br>Tarih (TSİ): 07/04/2026 13:30<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 10.19 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.98254,
+          12.15194
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 15:06",
+        "description": "Tarih (UTC): 07/04/2026 12:06<br>Tarih (TSİ): 07/04/2026 15:06<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 10.96 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.18907,
+          12.18764
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 15:06",
+        "description": "Tarih (UTC): 07/04/2026 12:06<br>Tarih (TSİ): 07/04/2026 15:06<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 10.09 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.71865,
+          12.505
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 15:06",
+        "description": "Tarih (UTC): 07/04/2026 12:06<br>Tarih (TSİ): 07/04/2026 15:06<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 10.60 - Olası yangın<br>Güven: Düşük",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.04086,
+          12.73285
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 15:06",
+        "description": "Tarih (UTC): 07/04/2026 12:06<br>Tarih (TSİ): 07/04/2026 15:06<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 11.07 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.58238,
+          14.11475
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 15:06",
+        "description": "Tarih (UTC): 07/04/2026 12:06<br>Tarih (TSİ): 07/04/2026 15:06<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 15.89 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.23206,
+          15.18295
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 15:06",
+        "description": "Tarih (UTC): 07/04/2026 12:06<br>Tarih (TSİ): 07/04/2026 15:06<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gündüz<br>FRP: 14.88 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.27605,
+          23.52945
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 00:14",
+        "description": "Tarih (UTC): 07/04/2026 21:14<br>Tarih (TSİ): 08/04/2026 00:14<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 14.39 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.61214,
+          23.83433
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 00:14",
+        "description": "Tarih (UTC): 07/04/2026 21:14<br>Tarih (TSİ): 08/04/2026 00:14<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 29.29 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          63.04271,
+          39.65903
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:50",
+        "description": "Tarih (UTC): 07/04/2026 22:50<br>Tarih (TSİ): 08/04/2026 01:50<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 10.68 - Olası yangın<br>Güven: Yüksek",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          48.96103,
+          27.57289
+        ]
+      },
+      "properties": {
+        "name": "YANGIN - 01:54",
+        "description": "Tarih (UTC): 07/04/2026 22:54<br>Tarih (TSİ): 08/04/2026 01:54<br>Uydu: N<br>Kaynak: VIIRS_SNPP_NRT<br>Enstrüman: VIIRS<br>Zaman: Gece<br>FRP: 10.40 - Olası yangın<br>Güven: Orta",
+        "marker-color": "orange",
+        "marker-size": "medium"
+      }
+    }
+  ]
+}
